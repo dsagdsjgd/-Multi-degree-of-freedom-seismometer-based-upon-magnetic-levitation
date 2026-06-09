@@ -1,0 +1,1 @@
+# -Multi-degree-of-freedom-seismometer-based-upon-magnetic-levitation
